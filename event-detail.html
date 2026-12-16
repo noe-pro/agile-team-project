@@ -48,6 +48,7 @@
       document.getElementById("event-status").textContent = current.registered ? "Inscrit" : "Non inscrit";
       document.getElementById("register-button").textContent =
         current.registered ? "Annuler mon inscription" : "S'inscrire";
+      document.getElementById("register-button").setAttribute("aria-pressed", current.registered ? "true" : "false");
     }
 
     document.getElementById("register-button").addEventListener("click", function () {
